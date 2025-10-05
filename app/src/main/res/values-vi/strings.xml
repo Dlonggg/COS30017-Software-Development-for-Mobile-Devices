@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Ứng dụng Leo Núi</string>
+    <string name="climb">Leo</string>
+    <string name="fall">Ngã</string>
+    <string name="reset">Đặt lại</string>
+    <string name="score_placeholder">Điểm: 0</string>
+    <string name="hold_placeholder">Vị trí: 0</string>
+    <string name="score_label">Điểm: %1$d</string>
+    <string name="hold_label">Vị trí: %1$d</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Climbing Score App</string>
+    <string name="climb">Climb</string>
+    <string name="fall">Fall</string>
+    <string name="reset">Reset</string>
+    <string name="score_placeholder">Score: 0</string>
+    <string name="hold_placeholder">Hold: 0</string>
+    <string name="score_label">Score: %1$d</string>
+    <string name="hold_label">Hold: %1$d</string>
+</resources>
